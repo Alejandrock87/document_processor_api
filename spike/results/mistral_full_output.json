@@ -1,0 +1,443 @@
+{
+  "raw": {
+    "pages": [
+      {
+        "index": 1,
+        "source_index": 0,
+        "dimensions": {
+          "dpi": 200,
+          "height": 2339,
+          "width": 1654
+        },
+        "header": null,
+        "footer": null,
+        "hyperlinks": []
+      },
+      {
+        "index": 2,
+        "source_index": 1,
+        "dimensions": {
+          "dpi": 200,
+          "height": 2339,
+          "width": 1654
+        },
+        "header": null,
+        "footer": null,
+        "hyperlinks": []
+      },
+      {
+        "index": 3,
+        "source_index": 2,
+        "dimensions": {
+          "dpi": 200,
+          "height": 2339,
+          "width": 1654
+        },
+        "header": null,
+        "footer": null,
+        "hyperlinks": []
+      }
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "26/2/26, 10:35 a.m."
+      },
+      {
+        "index": 1,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "ReTHUS"
+      },
+      {
+        "index": 2,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "SISPRO - Aplicativos Misionales"
+      },
+      {
+        "index": 3,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "Menú"
+      },
+      {
+        "index": 4,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "Iniciar Sesión"
+      },
+      {
+        "index": 5,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "Registrarse"
+      },
+      {
+        "index": 6,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "https://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/ConsultaPublicaDeTHxIdentificacion.aspx"
+      },
+      {
+        "index": 7,
+        "page": 1,
+        "source_page_index": 0,
+        "text": "1/3"
+      },
+      {
+        "index": 8,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "26/2/26, 10:35 a.m."
+      },
+      {
+        "index": 9,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "ReTHUS"
+      },
+      {
+        "index": 10,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "# ReTHUS"
+      },
+      {
+        "index": 11,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "A continuación diligencie la identificación o nombre y apellido de la persona a consultar en el Registro Único Nacional de Talento Humano en Salud."
+      },
+      {
+        "index": 12,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Tipo de Identificación *"
+      },
+      {
+        "index": 13,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Cedula de Ciudadanía"
+      },
+      {
+        "index": 14,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Número de Identificación *"
+      },
+      {
+        "index": 15,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "52045135"
+      },
+      {
+        "index": 16,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Primer Nombre"
+      },
+      {
+        "index": 17,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Primer Apellido"
+      },
+      {
+        "index": 18,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Confirme los números de la Imagen *"
+      },
+      {
+        "index": 19,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "7871"
+      },
+      {
+        "index": 20,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Cambiar"
+      },
+      {
+        "index": 21,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "5128"
+      },
+      {
+        "index": 22,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Verificar Registro en ReTHUS"
+      },
+      {
+        "index": 23,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Limpiar"
+      },
+      {
+        "index": 24,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Resultado General -2026-02-26→10:23:59 AM"
+      },
+      {
+        "index": 25,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "[tbl-0.md](tbl-0.md)"
+      },
+      {
+        "index": 26,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "De conformidad con los artículos 100 y 101 del Decreto Ley 2106 de 2019, una vez revisadas las bases de datos del Registro Único Nacional de Talento Humano en Salud se constató que el (la) señor(a) SANDRA JOANNA BARRERA LATORRE identificado(a) con CC 52045135 registra La siguiente información:"
+      },
+      {
+        "index": 27,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "2026-02-26→10:23:59 AM"
+      },
+      {
+        "index": 28,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Información Académica"
+      },
+      {
+        "index": 29,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "[tbl-1.md](tbl-1.md)"
+      },
+      {
+        "index": 30,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "Datos SSO"
+      },
+      {
+        "index": 31,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "[tbl-2.md](tbl-2.md)"
+      },
+      {
+        "index": 32,
+        "page": 2,
+        "source_page_index": 1,
+        "text": "https://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/ConsultaPublicaDeTHxIdentificacion.aspx"
+      },
+      {
+        "index": 33,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "26/2/26, 10:35 a.m."
+      },
+      {
+        "index": 34,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "ReTHUS"
+      },
+      {
+        "index": 35,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "[tbl-3.md](tbl-3.md)"
+      },
+      {
+        "index": 36,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "La información dispuesta se encuentra en proceso de actualización de conformidad con lo señalado por el Ministerio de Salud y Protección Social. El talento humano en salud puede continuar ejerciendo su profesión u ocupación del área de la salud, presentando los documentos que acreditaron el cumplimiento de los requisitos que se encontraban vigentes (Resolución de autorización de ejercicio en todo el territorio nacional, expedida por este Ministerio o por una Secretaría de Salud, y según la profesión, tarjeta profesional, matrícula profesional, etc.). Registro Único Nacional del Talento Humano en Salud (ReTHUS)."
+      },
+      {
+        "index": 37,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "# SISPRO"
+      },
+      {
+        "index": 38,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Dirección:"
+      },
+      {
+        "index": 39,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Carrera 13 # 32-76 (piso 1)"
+      },
+      {
+        "index": 40,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Cundinamarca, Bogotá D.C."
+      },
+      {
+        "index": 41,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Código Postal: 110311"
+      },
+      {
+        "index": 42,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Horario de atención:"
+      },
+      {
+        "index": 43,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Lunes a viernes 8:00 a.m. a 4:00 p.m. (jornada continua)"
+      },
+      {
+        "index": 44,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "# Contacto"
+      },
+      {
+        "index": 45,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Teléfono"
+      },
+      {
+        "index": 46,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "conmutador:"
+      },
+      {
+        "index": 47,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "En Bogotá: 601 330 5043 Opción 2"
+      },
+      {
+        "index": 48,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Resto del país: 018000960020 Opción"
+      },
+      {
+        "index": 49,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Correo de notificaciones judiciales:"
+      },
+      {
+        "index": 50,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "notificacionesjudiciales@minsalud.gov.co"
+      },
+      {
+        "index": 51,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "Términos y condiciones"
+      },
+      {
+        "index": 52,
+        "page": 3,
+        "source_page_index": 2,
+        "text": "https://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/ConsultaPublicaDeTHxIdentificacion.aspx"
+      }
+    ],
+    "tables": [
+      {
+        "index": 0,
+        "page": 2,
+        "source_page_index": 1,
+        "table_id": "tbl-0.md",
+        "format": "markdown",
+        "text_preview": "|  Tipo\nIdentificación | Nro.\nIdentificación | Primer\nNombre | Segundo\nNombre | Primer\nApellido | Segundo\nApellido | Estado\nIdentificación:  |\n| --- | --- | --- | --- | --- | --- | --- |\n|  CC | 52045135 | SANDRA | JOANNA | BARRERA | LATORRE | Vigente  |"
+      },
+      {
+        "index": 1,
+        "page": 2,
+        "source_page_index": 1,
+        "table_id": "tbl-1.md",
+        "format": "markdown",
+        "text_preview": "|  Tipo\nPrograma | Origen\nObtención\nTítulo | Profesión u\nOcupación | Fecha inicio\nejercer\nActo\nAdministrativo | Acto\nAdministrativo | Entidad\nReportada  |\n| --- | --- | --- | --- | --- | --- |\n|  UNV | Local | MEDICINA | 1997-02-04 | 64 | COLEGIO\nMEDICO\nCOLOMBIA  |\n|  ESP | Local | ESPECIALIZACION\nEN GINECOLOGIA\nY OBSTETRICIA | 2000-09-21 | 78161 | COLEGIO\nMEDICO\nCOLOMBIA  |"
+      },
+      {
+        "index": 2,
+        "page": 2,
+        "source_page_index": 1,
+        "table_id": "tbl-2.md",
+        "format": "markdown",
+        "text_preview": "|  Tipo\nDescripción | Tipo\nLugar | Lugar Prestación | Fecha\nToledo | Fecha\nFilo | Modalidad\nDesarrollado  |\n| --- | --- | --- | --- | --- | --- |"
+      },
+      {
+        "index": 3,
+        "page": 3,
+        "source_page_index": 2,
+        "table_id": "tbl-3.md",
+        "format": "markdown",
+        "text_preview": "|  Prestación | Lugar Prestación | Inicio | Fin | Prestación  |\n| --- | --- | --- | --- | --- |\n|  Presto SSO | Local COLOMBIA|BOYACÁ|MONIQUIRÁ | 1996-01-02 | 1997-01-15 | Prestación de Servicio Profesional de Salud e IPS Habilitada  |"
+      }
+    ],
+    "images": []
+  },
+  "normalized": {
+    "full_text": "26/2/26, 10:35 a.m.\nReTHUS\nSISPRO - Aplicativos Misionales\n\nMenú\nIniciar Sesión\nRegistrarse\n\nhttps://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/ConsultaPublicaDeTHxIdentificacion.aspx\n1/3\n\n26/2/26, 10:35 a.m.\nReTHUS\n\n# ReTHUS\n\nA continuación diligencie la identificación o nombre y apellido de la persona a consultar en el Registro Único Nacional de Talento Humano en Salud.\n\nTipo de Identificación *\nCedula de Ciudadanía\nNúmero de Identificación *\n52045135\nPrimer Nombre\nPrimer Apellido\nConfirme los números de la Imagen *\n\n7871\n\nCambiar\n5128\n\nVerificar Registro en ReTHUS\nLimpiar\n\nResultado General -2026-02-26→10:23:59 AM\n\n[tbl-0.md](tbl-0.md)\n\nDe conformidad con los artículos 100 y 101 del Decreto Ley 2106 de 2019, una vez revisadas las bases de datos del Registro Único Nacional de Talento Humano en Salud se constató que el (la) señor(a) SANDRA JOANNA BARRERA LATORRE identificado(a) con CC 52045135 registra La siguiente información:\n\n2026-02-26→10:23:59 AM\n\nInformación Académica\n\n[tbl-1.md](tbl-1.md)\n\nDatos SSO\n\n[tbl-2.md](tbl-2.md)\n\nhttps://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/ConsultaPublicaDeTHxIdentificacion.aspx\n\n26/2/26, 10:35 a.m.\nReTHUS\n\n[tbl-3.md](tbl-3.md)\n\nLa información dispuesta se encuentra en proceso de actualización de conformidad con lo señalado por el Ministerio de Salud y Protección Social. El talento humano en salud puede continuar ejerciendo su profesión u ocupación del área de la salud, presentando los documentos que acreditaron el cumplimiento de los requisitos que se encontraban vigentes (Resolución de autorización de ejercicio en todo el territorio nacional, expedida por este Ministerio o por una Secretaría de Salud, y según la profesión, tarjeta profesional, matrícula profesional, etc.). Registro Único Nacional del Talento Humano en Salud (ReTHUS).\n\n# SISPRO\n\nDirección:\nCarrera 13 # 32-76 (piso 1)\nCundinamarca, Bogotá D.C.\nCódigo Postal: 110311\n\nHorario de atención:\nLunes a viernes 8:00 a.m. a 4:00 p.m. (jornada continua)\n\n# Contacto\n\nTeléfono\nconmutador:\nEn Bogotá: 601 330 5043 Opción 2\nResto del país: 018000960020 Opción\nCorreo de notificaciones judiciales:\nnotificacionesjudiciales@minsalud.gov.co\n\nTérminos y condiciones\n\nhttps://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/ConsultaPublicaDeTHxIdentificacion.aspx",
+    "tables": [
+      {
+        "index": 0,
+        "page": 2,
+        "source_page_index": 1,
+        "format": "markdown",
+        "markdown": "|  Tipo\nIdentificación | Nro.\nIdentificación | Primer\nNombre | Segundo\nNombre | Primer\nApellido | Segundo\nApellido | Estado\nIdentificación:  |\n| --- | --- | --- | --- | --- | --- | --- |\n|  CC | 52045135 | SANDRA | JOANNA | BARRERA | LATORRE | Vigente  |"
+      },
+      {
+        "index": 1,
+        "page": 2,
+        "source_page_index": 1,
+        "format": "markdown",
+        "markdown": "|  Tipo\nPrograma | Origen\nObtención\nTítulo | Profesión u\nOcupación | Fecha inicio\nejercer\nActo\nAdministrativo | Acto\nAdministrativo | Entidad\nReportada  |\n| --- | --- | --- | --- | --- | --- |\n|  UNV | Local | MEDICINA | 1997-02-04 | 64 | COLEGIO\nMEDICO\nCOLOMBIA  |\n|  ESP | Local | ESPECIALIZACION\nEN GINECOLOGIA\nY OBSTETRICIA | 2000-09-21 | 78161 | COLEGIO\nMEDICO\nCOLOMBIA  |"
+      },
+      {
+        "index": 2,
+        "page": 2,
+        "source_page_index": 1,
+        "format": "markdown",
+        "markdown": "|  Tipo\nDescripción | Tipo\nLugar | Lugar Prestación | Fecha\nToledo | Fecha\nFilo | Modalidad\nDesarrollado  |\n| --- | --- | --- | --- | --- | --- |"
+      },
+      {
+        "index": 3,
+        "page": 3,
+        "source_page_index": 2,
+        "format": "markdown",
+        "markdown": "|  Prestación | Lugar Prestación | Inicio | Fin | Prestación  |\n| --- | --- | --- | --- | --- |\n|  Presto SSO | Local COLOMBIA|BOYACÁ|MONIQUIRÁ | 1996-01-02 | 1997-01-15 | Prestación de Servicio Profesional de Salud e IPS Habilitada  |"
+      }
+    ]
+  },
+  "summary": {
+    "pages": 3,
+    "detected_tables": 4,
+    "detected_images": 0,
+    "text_chars": 2295,
+    "ocr": {
+      "used": true,
+      "engine": "mistral_azure",
+      "model_version": "mistral-document-ai-2512",
+      "pages_processed": 3,
+      "provider": "azure_mistral"
+    }
+  }
+}

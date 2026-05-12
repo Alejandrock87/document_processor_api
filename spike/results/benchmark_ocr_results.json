@@ -1,0 +1,92 @@
+[
+  {
+    "engine": "rapidocr",
+    "table_mode": "default",
+    "records": [
+      {
+        "file": "prueba rethus 1.pdf",
+        "phase": "cold_start",
+        "elapsed_ms": 19927.35,
+        "pages": 3,
+        "tables_detected": 3,
+        "text_chars": 2122,
+        "text_preview": "<!-- image -->  | Tipo Identificacion   | Nro. Identificacion   | Primer Nombre   | Segundo Nombre   | Primer Apellido   | Segundo Apellido   | Estado Identificacion:   | |-----------------------|-----------------------|-----------------|------------------|-------------------|--------------------|--------------------------|  | Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion    "
+      },
+      {
+        "file": "prueba rethus 1.pdf",
+        "phase": "warm",
+        "elapsed_ms": 18506.7,
+        "pages": 3,
+        "tables_detected": 3,
+        "text_chars": 2122,
+        "text_preview": "<!-- image -->  | Tipo Identificacion   | Nro. Identificacion   | Primer Nombre   | Segundo Nombre   | Primer Apellido   | Segundo Apellido   | Estado Identificacion:   | |-----------------------|-----------------------|-----------------|------------------|-------------------|--------------------|--------------------------|  | Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion    "
+      },
+      {
+        "file": "synthetic_digital_table.pdf",
+        "phase": "warm",
+        "elapsed_ms": 2029.05,
+        "pages": 1,
+        "tables_detected": 1,
+        "text_chars": 240,
+        "text_preview": "<!-- image -->  |   ID | Concepto   |   Cantidad |   Total | |------|------------|------------|---------| |    1 | Servicio A |          2 |     120 | |    2 | Servicio B |          1 |      80 | |    3 | Soporte    |          3 |     210 |"
+      }
+    ]
+  },
+  {
+    "engine": "tesseract_cli",
+    "table_mode": "default",
+    "error": "Tesseract is not available, aborting: [WinError 2] El sistema no puede encontrar el archivo especificado Install tesseract on your system and the tesseract binary is discoverable. The actual command for Tesseract can be specified in `pipeline_options.ocr_options.tesseract_cmd='tesseract'`. Alternatively, Docling has support for other OCR engines. See the documentation.",
+    "records": []
+  },
+  {
+    "engine": "easyocr",
+    "table_mode": "default",
+    "error": "EasyOCR is not installed. Please install it via `pip install easyocr` to use this OCR engine. Alternatively, Docling has support for other OCR engines. See the documentation.",
+    "records": []
+  },
+  {
+    "engine": "rapidocr",
+    "table_mode": "accurate",
+    "records": [
+      {
+        "file": "prueba rethus 1.pdf",
+        "phase": "cold_start",
+        "elapsed_ms": 18499.55,
+        "pages": 3,
+        "tables_detected": 3,
+        "text_chars": 2122,
+        "text_preview": "<!-- image -->  | Tipo Identificacion   | Nro. Identificacion   | Primer Nombre   | Segundo Nombre   | Primer Apellido   | Segundo Apellido   | Estado Identificacion:   | |-----------------------|-----------------------|-----------------|------------------|-------------------|--------------------|--------------------------|  | Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion    "
+      },
+      {
+        "file": "prueba rethus 1.pdf",
+        "phase": "warm",
+        "elapsed_ms": 18504.0,
+        "pages": 3,
+        "tables_detected": 3,
+        "text_chars": 2122,
+        "text_preview": "<!-- image -->  | Tipo Identificacion   | Nro. Identificacion   | Primer Nombre   | Segundo Nombre   | Primer Apellido   | Segundo Apellido   | Estado Identificacion:   | |-----------------------|-----------------------|-----------------|------------------|-------------------|--------------------|--------------------------|  | Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion    "
+      },
+      {
+        "file": "synthetic_digital_table.pdf",
+        "phase": "warm",
+        "elapsed_ms": 2003.76,
+        "pages": 1,
+        "tables_detected": 1,
+        "text_chars": 240,
+        "text_preview": "<!-- image -->  |   ID | Concepto   |   Cantidad |   Total | |------|------------|------------|---------| |    1 | Servicio A |          2 |     120 | |    2 | Servicio B |          1 |      80 | |    3 | Soporte    |          3 |     210 |"
+      }
+    ]
+  },
+  {
+    "engine": "tesseract_cli",
+    "table_mode": "accurate",
+    "error": "Tesseract is not available, aborting: [WinError 2] El sistema no puede encontrar el archivo especificado Install tesseract on your system and the tesseract binary is discoverable. The actual command for Tesseract can be specified in `pipeline_options.ocr_options.tesseract_cmd='tesseract'`. Alternatively, Docling has support for other OCR engines. See the documentation.",
+    "records": []
+  },
+  {
+    "engine": "easyocr",
+    "table_mode": "accurate",
+    "error": "EasyOCR is not installed. Please install it via `pip install easyocr` to use this OCR engine. Alternatively, Docling has support for other OCR engines. See the documentation.",
+    "records": []
+  }
+]

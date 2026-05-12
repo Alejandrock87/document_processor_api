@@ -1,0 +1,55 @@
+[project]
+name = "document-processor"
+version = "0.1.0"
+description = "Format-aware, deterministic document extraction core and API"
+readme = "README.md"
+authors = [
+    { name = "Aleandro", email = "alejandro@myvoya.ai" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "python-multipart>=0.0.9",
+    "pydantic>=2.8.0",
+    "docling>=2.12.0",
+    "openpyxl>=3.1.5",
+    "python-calamine>=0.6.2",
+    "xlrd>=2.0.1",
+    "duckdb>=1.0.0",
+    "docx2python>=3.5.0",
+    "python-docx>=1.1.2",
+    "pypdf[crypto]>=6.0.0",
+    "msoffcrypto-tool>=6.0.0",
+    "python-magic>=0.4.27",
+    "defusedxml>=0.7.1",
+    "charset-normalizer>=3.3.0",
+    "reportlab>=4.4.10",
+    "onnxruntime>=1.24.3",
+]
+
+[project.scripts]
+document-processor = "document_processor:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.6.0",
+    "httpx>=0.28.0",
+    "xlwt>=1.3.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.9,<0.11.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["spike"]
+
+[tool.ruff.lint]
+select = ["F"]

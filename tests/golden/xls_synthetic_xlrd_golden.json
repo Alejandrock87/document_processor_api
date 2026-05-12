@@ -1,0 +1,60 @@
+{
+  "raw": {
+    "sheets": [
+      {
+        "name": "Ventas",
+        "index": 0,
+        "state": "visible",
+        "merged_ranges": [],
+        "rows": [
+          [
+            "Producto",
+            "Cantidad"
+          ],
+          [
+            "Cable",
+            2.0
+          ],
+          [
+            "Total",
+            ""
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "Resumen",
+            ""
+          ]
+        ],
+        "cells": [],
+        "named_tables": [],
+        "charts": [],
+        "images": [],
+        "pivots": []
+      }
+    ],
+    "workbook_properties": {}
+  },
+  "normalized": {
+    "full_text": "Ventas",
+    "tables": []
+  },
+  "summary": {
+    "sheets": 1,
+    "cells": 10,
+    "has_formulas": false,
+    "source": "xlrd",
+    "warnings": [
+      "calamine_failed"
+    ],
+    "fallbacks_applied": [
+      "xlrd"
+    ],
+    "transformations_applied": [],
+    "loss_flags": [
+      "xlrd_limited_fidelity"
+    ]
+  }
+}

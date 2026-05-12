@@ -1,0 +1,110 @@
+{
+  "file": "E:\\SISTRAN 2026\\API_Document_Intelligence\\document-processor\\..\\documentos_ejemplo\\prueba rethus 1.pdf",
+  "comparison": [
+    {
+      "backend": "rapidocr",
+      "elapsed_ms": 28828.35,
+      "pages": 3,
+      "detected_tables": 2,
+      "detected_images": 33,
+      "text_chars": 2122,
+      "ocr": {
+        "used": true,
+        "engine": "rapidocr",
+        "model_version": null
+      },
+      "text_preview": "<!-- image -->\n\n| Tipo Identificacion   | Nro. Identificacion   | Primer Nombre   | Segundo Nombre   | Primer Apellido   | Segundo Apellido   | Estado Identificacion:   |\n|-----------------------|-----------------------|-----------------|------------------|-------------------|--------------------|--------------------------|\n\n| Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion                       | Fecha inicio ejercer Acto Administrativo   |   Acto Administrativo | Entidad Reportad(       |\n|-----------------|---------------------------|-------------------------------------"
+    },
+    {
+      "backend": "mistral_azure",
+      "elapsed_ms": 3136.17,
+      "pages": 3,
+      "detected_tables": 4,
+      "detected_images": 0,
+      "text_chars": 2295,
+      "ocr": {
+        "used": true,
+        "engine": "mistral_azure",
+        "model_version": "mistral-document-ai-2512",
+        "pages_processed": 3,
+        "provider": "azure_mistral"
+      },
+      "text_preview": "26/2/26, 10:35 a.m.\nReTHUS\nSISPRO - Aplicativos Misionales\n\nMen\u00fa\nIniciar Sesi\u00f3n\nRegistrarse\n\nhttps://web.sispro.gov.co/THS/Cliente/ConsultasPublicas/ConsultaPublicaDeTHxIdentificacion.aspx\n1/3\n\n26/2/26, 10:35 a.m.\nReTHUS\n\n# ReTHUS\n\nA continuaci\u00f3n diligencie la identificaci\u00f3n o nombre y apellido de la persona a consultar en el Registro \u00danico Nacional de Talento Humano en Salud.\n\nTipo de Identificaci\u00f3n *\nCedula de Ciudadan\u00eda\nN\u00famero de Identificaci\u00f3n *\n52045135\nPrimer Nombre\nPrimer Apellido\nConfirme los n\u00fameros de la Imagen *\n\n7871\n\nCambiar\n5128\n\nVerificar Registro en ReTHUS\nLimpiar\n\nResultado Ge"
+    }
+  ],
+  "derived_metrics": {
+    "baseline_backend": "rapidocr",
+    "candidate_backend": "mistral_azure",
+    "page_coverage_pct": 100.0,
+    "latency_reduction_pct": 89.12,
+    "speedup_x": 9.19,
+    "text_chars_increase_pct": 8.15,
+    "table_count_increase_pct": 100.0,
+    "precision_note": "No existe ground truth etiquetado para este PDF; los porcentajes reportados son metricas proxy de cobertura y rendimiento, no precision OCR absoluta."
+  },
+  "field_checklist_evaluation": [
+    {
+      "backend": "rapidocr",
+      "model": null,
+      "fields_found": 7,
+      "fields_total": 20,
+      "functional_precision_proxy_pct": 35.0,
+      "hits": [
+        "ReTHUS",
+        "Vigente",
+        "MEDICINA",
+        "1997-02-04",
+        "64",
+        "78161",
+        "Presto SSO"
+      ],
+      "misses": [
+        "SISPRO - Aplicativos Misionales",
+        "Cedula de Ciudadan\u00eda",
+        "52045135",
+        "SANDRA",
+        "JOANNA",
+        "BARRERA",
+        "LATORRE",
+        "ESPECIALIZACION EN GINECOLOGIA Y OBSTETRICIA",
+        "COLEGIO MEDICO COLOMBIA",
+        "MONIQUIR\u00c1",
+        "1996-01-02",
+        "1997-01-15",
+        "Prestaci\u00f3n de Servicio Profesional de Salud e IPS Habilitada"
+      ],
+      "method_note": "Checklist manual de 20 campos visibles del PDF de prueba; mide cobertura funcional de informacion clave, no precision OCR cientifica por caracter."
+    },
+    {
+      "backend": "mistral_azure",
+      "model": "mistral-document-ai-2512",
+      "fields_found": 20,
+      "fields_total": 20,
+      "functional_precision_proxy_pct": 100.0,
+      "hits": [
+        "ReTHUS",
+        "SISPRO - Aplicativos Misionales",
+        "Cedula de Ciudadan\u00eda",
+        "52045135",
+        "SANDRA",
+        "JOANNA",
+        "BARRERA",
+        "LATORRE",
+        "Vigente",
+        "MEDICINA",
+        "ESPECIALIZACION EN GINECOLOGIA Y OBSTETRICIA",
+        "1997-02-04",
+        "64",
+        "78161",
+        "COLEGIO MEDICO COLOMBIA",
+        "Presto SSO",
+        "MONIQUIR\u00c1",
+        "1996-01-02",
+        "1997-01-15",
+        "Prestaci\u00f3n de Servicio Profesional de Salud e IPS Habilitada"
+      ],
+      "misses": [],
+      "method_note": "Checklist manual de 20 campos visibles del PDF de prueba; mide cobertura funcional de informacion clave, no precision OCR cientifica por caracter."
+    }
+  ]
+}

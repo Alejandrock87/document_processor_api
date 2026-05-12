@@ -1,0 +1,23 @@
+services:
+  document-processor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        PRELOAD_OCR_MODELS: "1"
+    container_name: document-processor
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./.env
+    volumes:
+      - ./spike/corpus:/app/spike/corpus
+      - ./spike/results:/app/spike/results
+    environment:
+      - PYTHONUNBUFFERED=1
+      - DP_REQUIRE_LIBMAGIC=true
+      - DP_MAX_FILES_PER_REQUEST=1
+      - DP_MAX_FILE_SIZE_BYTES=26214400
+      - DP_PREWARM_RAPIDOCR_BACKEND=true
+      - DP_MISTRAL_AZURE_TIMEOUT_SECONDS=240

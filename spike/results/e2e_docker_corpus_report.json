@@ -1,0 +1,269 @@
+{
+  "timestamp_epoch": 1773378060,
+  "base_url": "http://127.0.0.1:8000",
+  "health": {
+    "status": "ok",
+    "libmagic_available": true,
+    "docling_ready": true,
+    "max_file_size_bytes": 26214400,
+    "max_files_per_request": 20,
+    "request_timeout_seconds": 120,
+    "default_ocr_backend": "rapidocr"
+  },
+  "cases_total": 6,
+  "cases_passed": 6,
+  "cases_failed": 0,
+  "cases": [
+    {
+      "name": "octet_csv",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "result": {
+          "client_file_id": "f1",
+          "file_id": "file_001",
+          "status": "ok",
+          "input": {
+            "filename": "synthetic_utf8.csv",
+            "size_bytes": 44,
+            "sha256": "6bbc3d7b3760ddf5e259bd84d5c93f925890d7677777376d8416f8a000194ea3",
+            "detected_type": "csv",
+            "detected_family": "spreadsheet",
+            "detected_mime": "text/csv",
+            "mime_source": "libmagic",
+            "extension": ".csv",
+            "password_provided": false,
+            "encrypted": false,
+            "unlocked": false
+          },
+          "extraction": {
+            "route": "csv_extractor",
+            "extractor": "csv_extractor",
+            "warnings": []
+          },
+          "content": {
+            "raw": {
+              "table": {
+                "columns": [
+                  "id",
+                  "nombre",
+                  "monto"
+                ],
+                "rows": [
+                  [
+                    1,
+                    "Ana",
+                    100.5
+                  ],
+                  [
+                    2,
+                    "Luis",
+                    200.0
+                  ]
+                ],
+                "dialect": {
+                  "delimiter": ","
+                },
+                "encoding": "utf-8",
+                "header_detected": true
+              }
+            },
+            "normalized": {
+              "tables": [
+                {
+                  "table_id": "csv_table_0",
+                  "headers": [
+                    "id",
+                    "nombre",
+                    "monto"
+                  ],
+                  "rows": [
+                    {
+                      "id": 1,
+                      "nombre": "Ana",
+                      "monto": 100.5
+                    },
+                    {
+                      "id": 2,
+                      "nombre": "Luis",
+                      "monto": 200.0
+                    }
+                  ]
+                }
+              ]
+            },
+            "summary": {
+              "rows": 2,
+              "columns": 3
+            }
+          }
+        },
+        "raw_text_head": "{\"request_id\":\"b7b063a2-859e-4e21-9271-30a5df0362b4\",\"schema_version\":\"3.0.0\",\"results\":[{\"client_file_id\":\"f1\",\"file_id\":\"file_001\",\"status\":\"ok\",\"input\":{\"filename\":\"synthetic_utf8.csv\",\"size_bytes\":44,\"sha256\":\"6bbc3d7b3760ddf5e259bd84d5c93f925890d7677777376d8416f8a000194ea3\",\"detected_type\":\"csv\",\"detected_family\":\"spreadsheet\",\"detected_mime\":\"text/csv\",\"mime_source\":\"libmagic\",\"extension\":\".csv\",\"password_provided\":false,\"encrypted\":false,\"unlocked\":false},\"extraction\":{\"route\":\"csv_extrac"
+      }
+    },
+    {
+      "name": "multipart_real_docs",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "statuses": [
+          "ok",
+          "ok"
+        ],
+        "detected": [
+          "xlsx",
+          "docx"
+        ],
+        "raw_text_head": "{\"request_id\":\"228e518d-065d-4dd1-b0fa-55010b6a9269\",\"schema_version\":\"3.0.0\",\"results\":[{\"client_file_id\":\"f1\",\"file_id\":\"file_001\",\"status\":\"ok\",\"input\":{\"filename\":\"PRUEBAS_Informe de Entrega.xlsx\",\"size_bytes\":317385,\"sha256\":\"5993f109e300c772486eb0571dfd0307a56901cfb72c5587875d6661e3d98680\",\"detected_type\":\"xlsx\",\"detected_family\":\"spreadsheet\",\"detected_mime\":\"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet\",\"mime_source\":\"libmagic\",\"extension\":\".xlsx\",\"password_provided\""
+      }
+    },
+    {
+      "name": "json_protected_pdf_missing_password",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "result": {
+          "client_file_id": "f1",
+          "file_id": "file_001",
+          "status": "needs_password",
+          "input": {
+            "filename": "protected_sample.pdf",
+            "size_bytes": 1633,
+            "sha256": "0181849198772f69cd4161616661a502d4eab9cecd678a85872558b62099c1b8",
+            "detected_type": "pdf",
+            "detected_family": "pdf",
+            "detected_mime": "application/pdf",
+            "mime_source": "libmagic",
+            "extension": ".pdf",
+            "password_provided": false,
+            "encrypted": true,
+            "unlocked": false
+          },
+          "extraction": {
+            "route": "pdf_extractor",
+            "extractor": "pdf_extractor",
+            "warnings": []
+          },
+          "content": {
+            "summary": {
+              "bytes_received": 1633
+            }
+          }
+        },
+        "raw_text_head": "{\"request_id\":\"2c1a0496-0d72-45e3-b1bd-d5dfaf5ee6db\",\"schema_version\":\"3.0.0\",\"results\":[{\"client_file_id\":\"f1\",\"file_id\":\"file_001\",\"status\":\"needs_password\",\"input\":{\"filename\":\"protected_sample.pdf\",\"size_bytes\":1633,\"sha256\":\"0181849198772f69cd4161616661a502d4eab9cecd678a85872558b62099c1b8\",\"detected_type\":\"pdf\",\"detected_family\":\"pdf\",\"detected_mime\":\"application/pdf\",\"mime_source\":\"libmagic\",\"extension\":\".pdf\",\"password_provided\":false,\"encrypted\":true,\"unlocked\":false},\"extraction\":{\"rout"
+      }
+    },
+    {
+      "name": "json_protected_pdf_wrong_password",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "result": {
+          "client_file_id": "f1",
+          "file_id": "file_001",
+          "status": "invalid_password",
+          "input": {
+            "filename": "protected_sample.pdf",
+            "size_bytes": 1633,
+            "sha256": "0181849198772f69cd4161616661a502d4eab9cecd678a85872558b62099c1b8",
+            "detected_type": "pdf",
+            "detected_family": "pdf",
+            "detected_mime": "application/pdf",
+            "mime_source": "libmagic",
+            "extension": ".pdf",
+            "password_provided": true,
+            "encrypted": true,
+            "unlocked": false
+          },
+          "extraction": {
+            "route": "pdf_extractor",
+            "extractor": "pdf_extractor",
+            "warnings": []
+          },
+          "content": {
+            "summary": {
+              "bytes_received": 1633
+            }
+          }
+        },
+        "raw_text_head": "{\"request_id\":\"45d43350-578e-4885-a0f1-08df922ff706\",\"schema_version\":\"3.0.0\",\"results\":[{\"client_file_id\":\"f1\",\"file_id\":\"file_001\",\"status\":\"invalid_password\",\"input\":{\"filename\":\"protected_sample.pdf\",\"size_bytes\":1633,\"sha256\":\"0181849198772f69cd4161616661a502d4eab9cecd678a85872558b62099c1b8\",\"detected_type\":\"pdf\",\"detected_family\":\"pdf\",\"detected_mime\":\"application/pdf\",\"mime_source\":\"libmagic\",\"extension\":\".pdf\",\"password_provided\":true,\"encrypted\":true,\"unlocked\":false},\"extraction\":{\"rou"
+      }
+    },
+    {
+      "name": "json_protected_pdf_correct_password",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "result": {
+          "client_file_id": "f1",
+          "file_id": "file_001",
+          "status": "ok",
+          "input": {
+            "filename": "protected_sample.pdf",
+            "size_bytes": 1633,
+            "sha256": "0181849198772f69cd4161616661a502d4eab9cecd678a85872558b62099c1b8",
+            "detected_type": "pdf",
+            "detected_family": "pdf",
+            "detected_mime": "application/pdf",
+            "mime_source": "libmagic",
+            "extension": ".pdf",
+            "password_provided": true,
+            "encrypted": true,
+            "unlocked": true
+          },
+          "extraction": {
+            "route": "pdf_extractor",
+            "extractor": "pdf_extractor",
+            "warnings": [
+              "pdf_extraction_failed"
+            ]
+          },
+          "content": {
+            "summary": {
+              "bytes_received": 1633
+            }
+          }
+        },
+        "raw_text_head": "{\"request_id\":\"d5a08061-4f89-4f21-868c-4c154dbea385\",\"schema_version\":\"3.0.0\",\"results\":[{\"client_file_id\":\"f1\",\"file_id\":\"file_001\",\"status\":\"ok\",\"input\":{\"filename\":\"protected_sample.pdf\",\"size_bytes\":1633,\"sha256\":\"0181849198772f69cd4161616661a502d4eab9cecd678a85872558b62099c1b8\",\"detected_type\":\"pdf\",\"detected_family\":\"pdf\",\"detected_mime\":\"application/pdf\",\"mime_source\":\"libmagic\",\"extension\":\".pdf\",\"password_provided\":true,\"encrypted\":true,\"unlocked\":true},\"extraction\":{\"route\":\"pdf_extrac"
+      }
+    },
+    {
+      "name": "json_protected_xlsx_correct_password",
+      "passed": true,
+      "details": {
+        "http": 200,
+        "result": {
+          "client_file_id": "f1",
+          "file_id": "file_001",
+          "status": "ok",
+          "input": {
+            "filename": "protected_sample.xlsx",
+            "size_bytes": 10240,
+            "sha256": "296e8b01ff35cc1ab8a15098e99e90322b3bd1d4ab837507b3a8a390c7bc04dd",
+            "detected_type": "xlsx",
+            "detected_family": "spreadsheet",
+            "detected_mime": "application/x-ole-storage",
+            "mime_source": "libmagic",
+            "extension": ".xlsx",
+            "password_provided": true,
+            "encrypted": true,
+            "unlocked": true
+          },
+          "extraction": {
+            "route": "xlsx_extractor",
+            "extractor": "xlsx_extractor",
+            "warnings": [
+              "xlsx_extraction_failed"
+            ]
+          },
+          "content": {
+            "summary": {
+              "bytes_received": 10240
+            }
+          }
+        },
+        "raw_text_head": "{\"request_id\":\"88590260-c0c9-4bed-bd69-36b323a12262\",\"schema_version\":\"3.0.0\",\"results\":[{\"client_file_id\":\"f1\",\"file_id\":\"file_001\",\"status\":\"ok\",\"input\":{\"filename\":\"protected_sample.xlsx\",\"size_bytes\":10240,\"sha256\":\"296e8b01ff35cc1ab8a15098e99e90322b3bd1d4ab837507b3a8a390c7bc04dd\",\"detected_type\":\"xlsx\",\"detected_family\":\"spreadsheet\",\"detected_mime\":\"application/x-ole-storage\",\"mime_source\":\"libmagic\",\"extension\":\".xlsx\",\"password_provided\":true,\"encrypted\":true,\"unlocked\":true},\"extraction"
+      }
+    }
+  ]
+}

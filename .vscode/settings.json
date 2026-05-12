@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "E:/SISTRAN 2026/API_Document_Intelligence/document-processor/.venv/Scripts/python.exe",
+  "python.analysis.extraPaths": [
+    ".",
+    ".\\.venv\\Lib\\site-packages"
+  ]
+}

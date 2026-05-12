@@ -1,0 +1,69 @@
+{
+  "raw": {
+    "pages": [
+      {
+        "index": 1
+      },
+      {
+        "index": 2
+      },
+      {
+        "index": 3
+      }
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "text": "La informacion dispuesta se encuentra en proceso de actualizacion de conformidad con lo senalado por el Ministerio de Salud y Proteccion Social. El talento humano en salud puede continuar ejerciendo su profesion u ocupacion del area de la salud, presentando los documentos que acreditaron el cumplimiento de los requisitos que se encontrabanvigentes(Resoluciondeautorizacionde ejercicioentodoelterritorio nacional, expedida por este Ministerio o por una Secretaria de Salud, y segun la profesion, tarjeta profesional, matricula profesional, etc.). Registro Unico Nacional del Talento Humano enSalud (ReTHUs)."
+      }
+    ],
+    "tables": [
+      {
+        "index": 0,
+        "source_index": 1,
+        "text_preview": "| Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion                       | Fecha inicio ejercer Acto Administrativo   |   Acto Administrativo | Entidad Reportad(       |\n|-----------------|---------------------------|---------------------------------------------|--------------------------------------------|-----------------------|-------------------------|\n| UNV             | Local                     | MEDICINA                                    | 1997-02-04                                 |                    64 | COLEGII MEDICC COLOMBIA |\n| ESP             | Local                     | ESPECIALIZACION ENGINECOLOGIA Y OBSTETRICIA | 2000-09-21                                 |                 78161 | COLEGII MEDICC COLOMBIA |"
+      },
+      {
+        "index": 1,
+        "source_index": 2,
+        "text_preview": "| prestacion   | Lugar Prestacion   | inIcIO rin              | prestacioi                                                   |\n|--------------|--------------------|-------------------------|--------------------------------------------------------------|\n| Presto SSO   | Local              | 1996- 1997- 01-02 01-15 | Prestaci6l de Servicic Profesional de Salud e IPS Habilitada |"
+      }
+    ],
+    "images": [
+      {
+        "page": 2,
+        "count": 26
+      },
+      {
+        "page": 3,
+        "count": 7
+      }
+    ]
+  },
+  "normalized": {
+    "full_text": "<!-- image -->\n\n| Tipo Identificacion   | Nro. Identificacion   | Primer Nombre   | Segundo Nombre   | Primer Apellido   | Segundo Apellido   | Estado Identificacion:   |\n|-----------------------|-----------------------|-----------------|------------------|-------------------|--------------------|--------------------------|\n\n| Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion                       | Fecha inicio ejercer Acto Administrativo   |   Acto Administrativo | Entidad Reportad(       |\n|-----------------|---------------------------|---------------------------------------------|--------------------------------------------|-----------------------|-------------------------|\n| UNV             | Local                     | MEDICINA                                    | 1997-02-04                                 |                    64 | COLEGII MEDICC COLOMBIA |\n| ESP             | Local                     | ESPECIALIZACION ENGINECOLOGIA Y OBSTETRICIA | 2000-09-21                                 |                 78161 | COLEGII MEDICC COLOMBIA |\n\n<!-- image -->\n\n| prestacion   | Lugar Prestacion   | inIcIO rin              | prestacioi                                                   |\n|--------------|--------------------|-------------------------|--------------------------------------------------------------|\n| Presto SSO   | Local              | 1996- 1997- 01-02 01-15 | Prestaci6l de Servicic Profesional de Salud e IPS Habilitada |\n\nLa informacion dispuesta se encuentra en proceso de actualizacion de conformidad con lo senalado por el Ministerio de Salud y Proteccion Social. El talento humano en salud puede continuar ejerciendo su profesion u ocupacion del area de la salud, presentando los documentos que acreditaron el cumplimiento de los requisitos que se encontrabanvigentes(Resoluciondeautorizacionde ejercicioentodoelterritorio nacional, expedida por este Ministerio o por una Secretaria de Salud, y segun la profesion, tarjeta profesional, matricula profesional, etc.). Registro Unico Nacional del Talento Humano enSalud (ReTHUs).\n\n<!-- image -->\n\n<!-- image -->",
+    "tables": [
+      {
+        "index": 0,
+        "source_index": 1,
+        "markdown": "| Tipo Programa   | Origen Obtencion Titulo   | Profesion u Ocupacion                       | Fecha inicio ejercer Acto Administrativo   |   Acto Administrativo | Entidad Reportad(       |\n|-----------------|---------------------------|---------------------------------------------|--------------------------------------------|-----------------------|-------------------------|\n| UNV             | Local                     | MEDICINA                                    | 1997-02-04                                 |                    64 | COLEGII MEDICC COLOMBIA |\n| ESP             | Local                     | ESPECIALIZACION ENGINECOLOGIA Y OBSTETRICIA | 2000-09-21                                 |                 78161 | COLEGII MEDICC COLOMBIA |"
+      },
+      {
+        "index": 1,
+        "source_index": 2,
+        "markdown": "| prestacion   | Lugar Prestacion   | inIcIO rin              | prestacioi                                                   |\n|--------------|--------------------|-------------------------|--------------------------------------------------------------|\n| Presto SSO   | Local              | 1996- 1997- 01-02 01-15 | Prestaci6l de Servicic Profesional de Salud e IPS Habilitada |"
+      }
+    ]
+  },
+  "summary": {
+    "pages": 3,
+    "detected_tables": 2,
+    "detected_images": 33,
+    "text_chars": 2122,
+    "ocr": {
+      "used": true,
+      "engine": "rapidocr",
+      "model_version": null
+    }
+  }
+}

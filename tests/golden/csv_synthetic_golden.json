@@ -1,0 +1,56 @@
+{
+  "raw": {
+    "table": {
+      "columns": [
+        "id",
+        "name",
+        "total"
+      ],
+      "rows": [
+        [
+          1,
+          "Ana",
+          100
+        ],
+        [
+          2,
+          "Luis",
+          200
+        ]
+      ],
+      "dialect": {
+        "delimiter": ","
+      },
+      "encoding": "utf-8",
+      "header_detected": true
+    }
+  },
+  "normalized": {
+    "tables": [
+      {
+        "table_id": "csv_table_0",
+        "headers": [
+          "id",
+          "name",
+          "total"
+        ],
+        "rows": [
+          {
+            "id": 1,
+            "name": "Ana",
+            "total": 100
+          },
+          {
+            "id": 2,
+            "name": "Luis",
+            "total": 200
+          }
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "rows": 2,
+    "columns": 3
+  }
+}

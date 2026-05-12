@@ -1,0 +1,47 @@
+{
+  "raw": {
+    "pages": [
+      {
+        "index": 1
+      },
+      {
+        "index": 2
+      }
+    ],
+    "blocks": [
+      {
+        "index": 0,
+        "text": "Page 1 text\\nPage 2 text"
+      }
+    ],
+    "tables": [
+      {
+        "index": 0,
+        "source_index": 0,
+        "text_preview": "| a | b |"
+      }
+    ],
+    "images": []
+  },
+  "normalized": {
+    "full_text": "Page 1 text\\nPage 2 text",
+    "tables": [
+      {
+        "index": 0,
+        "source_index": 0,
+        "markdown": "| a | b |"
+      }
+    ]
+  },
+  "summary": {
+    "pages": 2,
+    "detected_tables": 1,
+    "detected_images": 0,
+    "text_chars": 24,
+    "ocr": {
+      "used": true,
+      "engine": "rapidocr",
+      "model_version": null
+    }
+  }
+}

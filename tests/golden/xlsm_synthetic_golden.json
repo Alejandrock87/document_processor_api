@@ -1,0 +1,171 @@
+{
+  "raw": {
+    "sheets": [
+      {
+        "name": "Ventas",
+        "index": 0,
+        "state": "visible",
+        "merged_ranges": [
+          "A4:B4"
+        ],
+        "cells": [
+          {
+            "address": "A1",
+            "row": 1,
+            "col": 1,
+            "value": "Producto",
+            "formula_text": null,
+            "cached_value": null,
+            "calculation_source": null,
+            "calculation_warning": null,
+            "number_format": "General",
+            "comment": null,
+            "hyperlink": null,
+            "rich_text": null,
+            "is_hidden": false
+          },
+          {
+            "address": "B1",
+            "row": 1,
+            "col": 2,
+            "value": "Cantidad",
+            "formula_text": null,
+            "cached_value": null,
+            "calculation_source": null,
+            "calculation_warning": null,
+            "number_format": "General",
+            "comment": null,
+            "hyperlink": null,
+            "rich_text": null,
+            "is_hidden": false
+          },
+          {
+            "address": "C1",
+            "row": 1,
+            "col": 3,
+            "value": "Precio",
+            "formula_text": null,
+            "cached_value": null,
+            "calculation_source": null,
+            "calculation_warning": null,
+            "number_format": "General",
+            "comment": null,
+            "hyperlink": null,
+            "rich_text": null,
+            "is_hidden": false
+          },
+          {
+            "address": "D1",
+            "row": 1,
+            "col": 4,
+            "value": "Total",
+            "formula_text": null,
+            "cached_value": null,
+            "calculation_source": null,
+            "calculation_warning": null,
+            "number_format": "General",
+            "comment": null,
+            "hyperlink": null,
+            "rich_text": null,
+            "is_hidden": false
+          },
+          {
+            "address": "A2",
+            "row": 2,
+            "col": 1,
+            "value": "Cable",
+            "formula_text": null,
+            "cached_value": null,
+            "calculation_source": null,
+            "calculation_warning": null,
+            "number_format": "General",
+            "comment": "Fila validada",
+            "hyperlink": "https://example.com/cable",
+            "rich_text": null,
+            "is_hidden": false
+          },
+          {
+            "address": "B2",
+            "row": 2,
+            "col": 2,
+            "value": 2,
+            "formula_text": null,
+            "cached_value": null,
+            "calculation_source": null,
+            "calculation_warning": null,
+            "number_format": "General",
+            "comment": null,
+            "hyperlink": null,
+            "rich_text": null,
+            "is_hidden": false
+          },
+          {
+            "address": "C2",
+            "row": 2,
+            "col": 3,
+            "value": 50,
+            "formula_text": null,
+            "cached_value": null,
+            "calculation_source": null,
+            "calculation_warning": null,
+            "number_format": "#,##0.00",
+            "comment": null,
+            "hyperlink": null,
+            "rich_text": null,
+            "is_hidden": false
+          },
+          {
+            "address": "D2",
+            "row": 2,
+            "col": 4,
+            "value": "=B2*C2",
+            "formula_text": "=B2*C2",
+            "cached_value": null,
+            "calculation_source": "file_cache",
+            "calculation_warning": null,
+            "number_format": "General",
+            "comment": null,
+            "hyperlink": null,
+            "rich_text": null,
+            "is_hidden": false
+          }
+        ],
+        "named_tables": [
+          {
+            "name": "SalesTable",
+            "ref": "A1:D2"
+          }
+        ],
+        "charts": [],
+        "images": [],
+        "pivots": []
+      }
+    ],
+    "workbook_properties": {
+      "title": null,
+      "subject": null,
+      "creator": "openpyxl",
+      "description": null,
+      "keywords": null,
+      "category": null,
+      "created": null,
+      "modified": null
+    }
+  },
+  "normalized": {
+    "full_text": "Ventas",
+    "tables": []
+  },
+  "summary": {
+    "sheets": 1,
+    "cells": 8,
+    "named_tables": 1,
+    "detected_comments": 1,
+    "detected_hyperlinks": 1,
+    "detected_charts": 0,
+    "detected_images": 0,
+    "detected_pivots": 0,
+    "has_formulas": true,
+    "has_vba": true
+  }
+}

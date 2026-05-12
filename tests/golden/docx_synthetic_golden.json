@@ -1,0 +1,114 @@
+{
+  "raw": {
+    "sections": [
+      {
+        "index": 0,
+        "blocks": [
+          "Reporte",
+          "Linea uno"
+        ]
+      },
+      {
+        "index": 1,
+        "blocks": [
+          "campo",
+          "valor",
+          "id",
+          "123"
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "index": 0,
+        "text": "Reporte",
+        "style": "Heading 1"
+      },
+      {
+        "type": "paragraph",
+        "index": 1,
+        "text": "Linea uno",
+        "style": "Normal"
+      },
+      {
+        "type": "table",
+        "index": 0,
+        "rows": 2,
+        "columns": 2
+      }
+    ],
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "Reporte",
+        "style": "Heading 1"
+      },
+      {
+        "index": 1,
+        "text": "Linea uno",
+        "style": "Normal"
+      }
+    ],
+    "tables": [
+      {
+        "index": 0,
+        "rows": [
+          [
+            "campo",
+            "valor"
+          ],
+          [
+            "id",
+            "123"
+          ]
+        ]
+      }
+    ],
+    "headers": [],
+    "footers": [],
+    "footnotes": [],
+    "endnotes": [],
+    "comments": [],
+    "hyperlinks": [],
+    "images": [],
+    "document_properties": {
+      "title": "",
+      "subject": "",
+      "author": "python-docx",
+      "category": "",
+      "created": "2013-12-23T23:15:00+00:00",
+      "modified": "2013-12-23T23:15:00+00:00"
+    }
+  },
+  "normalized": {
+    "full_text": "Reporte\nLinea uno\ncampo | valor\nid | 123",
+    "tables": [
+      {
+        "table_id": "docx_table_0",
+        "headers": [
+          "campo",
+          "valor"
+        ],
+        "rows": [
+          [
+            "id",
+            "123"
+          ]
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "sections": 2,
+    "paragraphs": 2,
+    "tables": 1,
+    "headers": 0,
+    "footers": 0,
+    "footnotes": 0,
+    "endnotes": 0,
+    "comments": 0,
+    "hyperlinks": 0,
+    "images": 0
+  }
+}
